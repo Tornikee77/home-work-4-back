@@ -1,0 +1,24 @@
+{
+  "name": "home-work-4-back",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "build": "echo 'No build step required'"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Tornikee77/home-work-4-back.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Tornikee77/home-work-4-back/issues"
+  },
+  "homepage": "https://github.com/Tornikee77/home-work-4-back#readme",
+  "description": "",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
